@@ -1,0 +1,8 @@
+{
+  "name": "json-cleanup-sprint",
+  "private": true,
+  "scripts": {
+    "start": "node main.ts",
+    "test": "node --test"
+  }
+}
